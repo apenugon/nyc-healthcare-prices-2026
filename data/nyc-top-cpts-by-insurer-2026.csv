@@ -1,0 +1,27 @@
+cpt_code,service,aetna_usd,anthem_bcbs_usd,cigna_usd,uhc_oxford_usd,fidelis_usd,oscar_usd,healthfirst_usd,metroplus_usd,bill_checker_url
+99203,New Patient Office / Urgent Care Visit (L3),83,92,144,173,134,150,113,234,https://patientprices.com/cpt/99203
+99213,Established Patient Visit (L3),59,60,107,121,70,122,92,187,https://patientprices.com/cpt/99213
+99214,Established Specialist / PCP Visit (L4),85,79,150,172,122,174,131,208,https://patientprices.com/cpt/99214
+G0463,Hospital Outpatient Clinic Facility Fee,942,969,6487,396,217,249,385,199,https://patientprices.com/cpt/G0463
+99283,Emergency Room Visit (L3),2200,4840,2459,1102,414,1310,288,265,https://patientprices.com/cpt/99283
+99284,Emergency Room Visit (L4),2602,5570,3310,1102,486,1310,454,270,https://patientprices.com/cpt/99284
+72148,Lumbar Spine MRI (Without Contrast),572,324,521,413,99,280,753,447,https://patientprices.com/cpt/72148
+73721,Knee MRI (Without Contrast),607,343,520,438,305,299,743,468,https://patientprices.com/cpt/73721
+70551,Brain MRI (Without Contrast),585,331,529,412,296,286,752,447,https://patientprices.com/cpt/70551
+73221,Shoulder MRI (Without Contrast),609,344,542,439,306,300,643,455,https://patientprices.com/cpt/73221
+74177,CT Abdomen & Pelvis (With Contrast),826,521,548,602,310,441,658,513,https://patientprices.com/cpt/74177
+71046,Chest X-Ray (2 Views),58,43,71,57,21,55,41,82,https://patientprices.com/cpt/71046
+73610,Ankle X-Ray (3+ Views),66,46,76,61,57,62,47,82,https://patientprices.com/cpt/73610
+76700,Abdominal Ultrasound,210,173,205,227,55,167,241,249,https://patientprices.com/cpt/76700
+77067,Screening Mammogram,303,151,266,253,54,185,235,204,https://patientprices.com/cpt/77067
+93306,Echocardiogram,201,141,248,264,67,227,188,446,https://patientprices.com/cpt/93306
+93000,Electrocardiogram (EKG),15,15,28,32,23,25,18,34,https://patientprices.com/cpt/93000
+45378,Diagnostic Colonoscopy,216,311,520,622,233,379,586,849,https://patientprices.com/cpt/45378
+43239,Upper Endoscopy (EGD) w/ Biopsy,168,324,540,702,1153,785,557,960,https://patientprices.com/cpt/43239
+29881,Knee Arthroscopy / Meniscus Surgery,279,523,991,1301,4354,1384,1888,1520,https://patientprices.com/cpt/29881
+85025,Complete Blood Count (CBC),9,23,17,10,12,12,29,11,https://patientprices.com/cpt/85025
+80053,Comprehensive Metabolic Panel (CMP),12,28,23,13,17,16,58,15,https://patientprices.com/cpt/80053
+80061,Lipid Panel,16,39,29,17,21,20,51,21,https://patientprices.com/cpt/80061
+84443,Thyroid TSH,20,49,37,21,27,25,64,24,https://patientprices.com/cpt/84443
+90837,60-Min Psychotherapy Session,137,119,123,182,94,296,292,218,https://patientprices.com/cpt/90837
+97110,Physical Therapy Exercise Unit,23,23,51,33,20,31,183,77,https://patientprices.com/cpt/97110

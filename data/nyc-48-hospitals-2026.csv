@@ -1,0 +1,49 @@
+hospital_name,system_name,borough,zip,er_l4_99284_usd,er_l3_99283_usd,lumbar_mri_72148_usd,colonoscopy_45378_usd,clinic_fee_g0463_usd,leapfrog_grade,cms_stars,patient_recommend_pct,avg_er_wait_min,patientprices_url
+BronxCare Health System - Concourse Division,BronxCare Health System,Bronx,10457,814,744,368,1457,,C,2,55,100,https://patientprices.com/provider/bronxcare-concourse-division
+Brookdale University Hospital Medical Center / One Brooklyn Health,One Brooklyn Health,Brooklyn,11212,577,377,402,1285,184,C,2,41,295,https://patientprices.com/provider/brookdale-one-brooklyn
+Elmhurst Hospital Center,NYC Health + Hospitals,Queens,11373,883,692,730,1864,151,D,2,61,105,https://patientprices.com/provider/elmhurst-hospital-center
+Flushing Hospital Medical Center,MediSys Health Network,Queens,11355,773,683,783,1721,305,,2,64,85,https://patientprices.com/provider/flushing-hospital-medical-center
+Interfaith Medical Center / One Brooklyn Health,One Brooklyn Health,Brooklyn,11213,568,371,396,1265,181,C,2,41,268,https://patientprices.com/provider/interfaith-one-brooklyn
+Jacobi Medical Center,NYC Health + Hospitals,Bronx,10461,,,,,,D,2,60,120,https://patientprices.com/provider/jacobi-medical-center
+Jamaica Hospital Medical Center,MediSys Health Network,Queens,11418,711,608,756,1953,274,C,3,64,95,https://patientprices.com/provider/jamaica-hospital-medical-center
+Lenox Health Greenwich Village,Northwell Health,Manhattan,10011,1415,1362,550,2402,315,,,67,165,https://patientprices.com/provider/lenox-health-greenwich-village
+Lenox Hill Hospital,Northwell Health,Manhattan,10075,1415,1362,550,2402,315,B,4,67,175,https://patientprices.com/provider/lenox-hill-hospital
+"Lincoln Medical Center (Martin Luther King, Jr.)",NYC Health + Hospitals,Bronx,10451,894,696,733,1871,151,C,2,53,130,https://patientprices.com/provider/lincoln-medical-center
+Long Island Jewish Forest Hills,Northwell Health (LIJ Health System),Queens,11375,1407,1358,590,2433,311,,,68,,https://patientprices.com/provider/long-island-jewish-forest-hills
+Long Island Jewish Medical Center,Northwell Health (LIJ Health System),Queens,11040,1407,1358,590,2433,321,B,3,68,150,https://patientprices.com/provider/long-island-jewish-medical-center
+Maimonides Medical Center,Maimonides Health,Brooklyn,11219,272,171,212,1638,243,B,3,63,185,https://patientprices.com/provider/maimonides-medical-center
+Maimonides Midwood Community Hospital,Maimonides Health,Brooklyn,11229,272,171,212,1638,243,B,3,51,195,https://patientprices.com/provider/maimonides-midwood
+Memorial Sloan Kettering Cancer Center,Memorial Sloan Kettering,Manhattan,10065,291,164,1548,3035,2382,,,,95,https://patientprices.com/provider/memorial-sloan-kettering
+Montefiore Medical Center - Jack D. Weiler Hospital (Einstein Campus),Montefiore Health System,Bronx,10461,1080,940,743,1546,218,B,3,64,90,https://patientprices.com/provider/montefiore-weiler-einstein-campus
+Montefiore Medical Center - Moses Campus,Montefiore Health System,Bronx,10467,1080,940,743,1546,218,B,3,64,110,https://patientprices.com/provider/montefiore-moses-campus
+Montefiore Medical Center - Wakefield Campus,Montefiore Health System,Bronx,10466,1080,940,743,1546,218,,2,64,80,https://patientprices.com/provider/montefiore-wakefield-campus
+Mount Sinai Brooklyn,Mount Sinai Health System,Brooklyn,11229,521,341,363,3065,166,C,2,70,225,https://patientprices.com/provider/mount-sinai-brooklyn
+Mount Sinai Hospital,Mount Sinai Health System,Manhattan,10029,521,341,940,3731,166,A,4,70,158,https://patientprices.com/provider/mount-sinai-hospital
+Mount Sinai Morningside,Mount Sinai Health System,Manhattan,10025,521,341,755,4620,166,C,3,62,225,https://patientprices.com/provider/mount-sinai-morningside
+Mount Sinai Queens,Mount Sinai Health System,Queens,11102,189,113,337,2348,63,B,4,70,75,https://patientprices.com/provider/mount-sinai-queens
+Mount Sinai West,Mount Sinai Health System,Manhattan,10019,521,341,755,4620,166,B,3,62,198,https://patientprices.com/provider/mount-sinai-west
+NYC Health + Hospitals/Bellevue,NYC Health + Hospitals,Manhattan,10016,829,665,728,1754,151,B,2,66,268,https://patientprices.com/provider/nyc-health-bellevue
+NYC Health + Hospitals/Harlem,NYC Health + Hospitals,Manhattan,10037,868,684,748,1845,151,C,2,49,295,https://patientprices.com/provider/nyc-health-harlem
+NYC Health + Hospitals/Kings County,NYC Health + Hospitals,Brooklyn,11203,805,635,718,1753,151,C,2,68,282,https://patientprices.com/provider/nyc-health-kings-county
+NYC Health + Hospitals/Metropolitan,NYC Health + Hospitals,Manhattan,10029,896,686,729,1866,151,C,2,65,278,https://patientprices.com/provider/nyc-health-metropolitan
+NYC Health + Hospitals/South Brooklyn Health,NYC Health + Hospitals,Brooklyn,11235,892,722,748,1885,153,C,2,60,298,https://patientprices.com/provider/nyc-health-south-brooklyn
+NYC Health + Hospitals/Woodhull,NYC Health + Hospitals,Brooklyn,11206,801,622,702,1738,153,D,1,52,310,https://patientprices.com/provider/nyc-health-woodhull
+NYU Langone Health - Cobble Hill,NYU Langone Health,Brooklyn,11201,2602,1898,912,,1963,,,75,158,https://patientprices.com/provider/nyu-langone-cobble-hill
+NYU Langone Health - Tisch Hospital/Kimmel Pavilion,NYU Langone Health,Manhattan,10016,3400,2135,992,4709,2389,A,5,75,142,https://patientprices.com/provider/nyu-langone-tisch
+NYU Langone Hospital - Brooklyn,NYU Langone Health,Brooklyn,11220,2602,1898,912,,1963,C,3,75,208,https://patientprices.com/provider/nyu-langone-brooklyn
+NewYork-Presbyterian Brooklyn Methodist Hospital,NewYork-Presbyterian,Brooklyn,11215,1331,1231,1149,3912,190,B,3,71,195,https://patientprices.com/provider/newyork-presbyterian-brooklyn-methodist
+NewYork-Presbyterian Lower Manhattan Hospital,NewYork-Presbyterian,Manhattan,10038,1331,1231,1149,3912,190,B,3,71,210,https://patientprices.com/provider/newyork-presbyterian-lower-manhattan
+NewYork-Presbyterian Queens,NewYork-Presbyterian,Queens,11355,1360,1260,1053,3099,247,B,3,70,120,https://patientprices.com/provider/newyork-presbyterian-queens
+NewYork-Presbyterian/Allen Hospital,NewYork-Presbyterian,Manhattan,10034,1331,1231,1149,3912,190,C,3,71,245,https://patientprices.com/provider/newyork-presbyterian-allen
+NewYork-Presbyterian/Columbia University Irving Medical Center,NewYork-Presbyterian,Manhattan,10032,1331,1231,1149,3912,190,A,5,71,168,https://patientprices.com/provider/newyork-presbyterian-columbia
+NewYork-Presbyterian/Weill Cornell Medical Center,NewYork-Presbyterian,Manhattan,10065,1331,1231,1149,3912,190,A,5,71,175,https://patientprices.com/provider/newyork-presbyterian-weill-cornell
+North Central Bronx Hospital,NYC Health + Hospitals,Bronx,10467,1002,811,727,1864,,D,2,60,70,https://patientprices.com/provider/north-central-bronx-hospital
+Queens Hospital Center,NYC Health + Hospitals,Queens,11432,798,640,715,1751,153,D,3,66,90,https://patientprices.com/provider/queens-hospital-center
+Richmond University Medical Center,Richmond University Medical Center,Staten Island,10310,1541,1295,1183,2380,175,C,2,46,218,https://patientprices.com/provider/richmond-university-medical-center
+SUNY Downstate / University Hospital at Downstate,SUNY Downstate Health Sciences University,Brooklyn,11203,534,248,384,1217,,C,2,64,285,https://patientprices.com/provider/suny-downstate-university-hospital
+St. Barnabas Hospital (SBH Health System),SBH Health System,Bronx,10457,369,275,305,831,172,C,2,55,95,https://patientprices.com/provider/sbh-health-system
+St. John's Episcopal Hospital,Episcopal Health Services (EHS),Queens,11691,600,484,508,,,,2,57,60,https://patientprices.com/provider/st-johns-episcopal-hospital
+Staten Island University Hospital - North,Northwell Health,Staten Island,10305,1407,1358,583,2459,269,B,3,59,175,https://patientprices.com/provider/staten-island-university-hospital-north
+Staten Island University Hospital - South / Prince's Bay,Northwell Health,Staten Island,10309,1407,1358,583,2459,269,C,2,59,198,https://patientprices.com/provider/staten-island-university-hospital-south
+The Brooklyn Hospital Center,The Brooklyn Hospital Center,Brooklyn,11201,1003,864,1310,2744,913,C,2,57,245,https://patientprices.com/provider/brooklyn-hospital-center
+Wyckoff Heights Medical Center,Wyckoff Heights Medical Center,Brooklyn,11237,527,432,475,1572,159,C,2,60,265,https://patientprices.com/provider/wyckoff-heights-medical-center

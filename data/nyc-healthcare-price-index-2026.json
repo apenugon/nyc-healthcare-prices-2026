@@ -1,0 +1,146 @@
+{
+    "benchmarks": [
+        {
+            "category": "Urgent Care vs. ER",
+            "cpt_codes": "99283 / 73610",
+            "est_savings_usd": 2521.0,
+            "guide_url": "https://patientprices.com/guide/urgent-care-vs-er-cost-nyc",
+            "hospital_markup_ratio": 5.4,
+            "hospital_median_usd": 3096.0,
+            "independent_median_usd": 575.0,
+            "independent_setting": "Urgent Care",
+            "service": "Sprained Ankle Exam + X-Ray"
+        },
+        {
+            "category": "Primary Care (Step 0)",
+            "cpt_codes": "99203 / G0463 / 85025",
+            "est_savings_usd": 1062.0,
+            "guide_url": "https://patientprices.com/guide/hospital-facility-fee-g0463-nyc",
+            "hospital_markup_ratio": 5.1,
+            "hospital_median_usd": 1320.0,
+            "independent_median_usd": 258.0,
+            "independent_setting": "Primary Care Office",
+            "service": "New PCP Visit + Baseline Labs & X-Ray (vs. G0463)"
+        },
+        {
+            "category": "Diagnostic Imaging",
+            "cpt_codes": "72148",
+            "est_savings_usd": 616.0,
+            "guide_url": "https://patientprices.com/guide/lumbar-mri-cost-nyc",
+            "hospital_markup_ratio": 2.7,
+            "hospital_median_usd": 969.0,
+            "independent_median_usd": 353.0,
+            "independent_setting": "Independent Imaging Center",
+            "service": "Lumbar Spine MRI (Without Contrast)"
+        },
+        {
+            "category": "Diagnostic Imaging",
+            "cpt_codes": "73721",
+            "est_savings_usd": 1136.0,
+            "guide_url": "https://patientprices.com/guide/knee-mri-cost-nyc",
+            "hospital_markup_ratio": 4.3,
+            "hospital_median_usd": 1481.0,
+            "independent_median_usd": 345.0,
+            "independent_setting": "Independent Imaging Center",
+            "service": "Knee MRI (Without Contrast)"
+        },
+        {
+            "category": "Diagnostic Imaging",
+            "cpt_codes": "70551",
+            "est_savings_usd": 608.0,
+            "guide_url": "https://patientprices.com/guide/brain-mri-cost-nyc",
+            "hospital_markup_ratio": 2.7,
+            "hospital_median_usd": 970.0,
+            "independent_median_usd": 362.0,
+            "independent_setting": "Independent Imaging Center",
+            "service": "Brain MRI (Without Contrast)"
+        },
+        {
+            "category": "GI / Endoscopy",
+            "cpt_codes": "45378",
+            "est_savings_usd": 2286.0,
+            "guide_url": "https://patientprices.com/guide/colonoscopy-cost-nyc",
+            "hospital_markup_ratio": 3.1,
+            "hospital_median_usd": 3385.0,
+            "independent_median_usd": 1099.0,
+            "independent_setting": "Surgery / Endoscopy Center (ASC)",
+            "service": "Diagnostic Colonoscopy (ASC vs. Hospital)"
+        },
+        {
+            "category": "Outpatient Surgery",
+            "cpt_codes": "29881",
+            "est_savings_usd": 1281.0,
+            "guide_url": "https://patientprices.com/guide/knee-arthroscopy-surgery-cost-nyc",
+            "hospital_markup_ratio": 1.4,
+            "hospital_median_usd": 4347.0,
+            "independent_median_usd": 3066.0,
+            "independent_setting": "Surgery / Endoscopy Center (ASC)",
+            "service": "Knee Arthroscopy / Meniscus Surgery"
+        },
+        {
+            "category": "Outpatient Surgery",
+            "cpt_codes": "66984",
+            "est_savings_usd": 1304.0,
+            "guide_url": "https://patientprices.com/guide/cataract-surgery-cost-nyc",
+            "hospital_markup_ratio": 1.5,
+            "hospital_median_usd": 3887.0,
+            "independent_median_usd": 2583.0,
+            "independent_setting": "Surgery / Endoscopy Center (ASC)",
+            "service": "Cataract Surgery with Lens Implant"
+        },
+        {
+            "category": "Infusion Therapy",
+            "cpt_codes": "96413",
+            "est_savings_usd": 1268.0,
+            "guide_url": "https://patientprices.com/guide/infusion-biologic-cost-nyc",
+            "hospital_markup_ratio": 5.3,
+            "hospital_median_usd": 1562.0,
+            "independent_median_usd": 294.0,
+            "independent_setting": "Outpatient Infusion Center",
+            "service": "Biologic / IV Infusion Administration"
+        },
+        {
+            "category": "Rehabilitation",
+            "cpt_codes": "97161 / 97110",
+            "est_savings_usd": 1072.0,
+            "guide_url": "https://patientprices.com/guide/physical-therapy-cost-nyc",
+            "hospital_markup_ratio": 5.5,
+            "hospital_median_usd": 1311.0,
+            "independent_median_usd": 239.0,
+            "independent_setting": "Physical Therapy Clinic",
+            "service": "Physical Therapy Initial Evaluation & Session"
+        },
+        {
+            "category": "Lab & Blood Work",
+            "cpt_codes": "85025 / 80053 / 80061",
+            "est_savings_usd": 52.0,
+            "guide_url": "https://patientprices.com/guide/blood-work-cost-nyc",
+            "hospital_markup_ratio": 1.8,
+            "hospital_median_usd": 118.0,
+            "independent_median_usd": 66.0,
+            "independent_setting": "Independent Lab (Quest / LabCorp)",
+            "service": "Comprehensive Blood Panel (CBC + CMP + Lipid + TSH)"
+        },
+        {
+            "category": "Mental Health",
+            "cpt_codes": "90837",
+            "est_savings_usd": 398.0,
+            "guide_url": "https://patientprices.com/guide/therapy-mental-health-cost-nyc",
+            "hospital_markup_ratio": 2.9,
+            "hospital_median_usd": 612.0,
+            "independent_median_usd": 214.0,
+            "independent_setting": "Behavioral Health / Therapy",
+            "service": "60-Minute Outpatient Psychotherapy Session"
+        }
+    ],
+    "coverage": {
+        "hospitals": 48,
+        "indexed_rate_rows": 12861089,
+        "non_hospital_clinics": 138573,
+        "total_providers": 138621
+    },
+    "dataset": "2026 NYC Healthcare Price Index",
+    "publisher": "PatientPrices",
+    "updated": "2026-12-17",
+    "url": "https://patientprices.com/nyc-healthcare-price-index"
+}

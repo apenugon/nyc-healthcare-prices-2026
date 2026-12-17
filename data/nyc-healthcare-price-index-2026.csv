@@ -1,0 +1,13 @@
+category,service,cpt_codes,independent_setting,independent_median_usd,hospital_median_usd,est_savings_usd,hospital_markup_ratio,guide_url
+"Urgent Care vs. ER","Sprained Ankle Exam + X-Ray","99283 / 73610","Urgent Care",575,3096,2521,5.4,https://patientprices.com/guide/urgent-care-vs-er-cost-nyc
+"Primary Care (Step 0)","New PCP Visit + Baseline Labs & X-Ray (vs. G0463)","99203 / G0463 / 85025","Primary Care Office",258,1320,1062,5.1,https://patientprices.com/guide/hospital-facility-fee-g0463-nyc
+"Diagnostic Imaging","Lumbar Spine MRI (Without Contrast)","72148","Independent Imaging Center",353,969,616,2.7,https://patientprices.com/guide/lumbar-mri-cost-nyc
+"Diagnostic Imaging","Knee MRI (Without Contrast)","73721","Independent Imaging Center",345,1481,1136,4.3,https://patientprices.com/guide/knee-mri-cost-nyc
+"Diagnostic Imaging","Brain MRI (Without Contrast)","70551","Independent Imaging Center",362,970,608,2.7,https://patientprices.com/guide/brain-mri-cost-nyc
+"GI / Endoscopy","Diagnostic Colonoscopy (ASC vs. Hospital)","45378","Surgery / Endoscopy Center (ASC)",1099,3385,2286,3.1,https://patientprices.com/guide/colonoscopy-cost-nyc
+"Outpatient Surgery","Knee Arthroscopy / Meniscus Surgery","29881","Surgery / Endoscopy Center (ASC)",3066,4347,1281,1.4,https://patientprices.com/guide/knee-arthroscopy-surgery-cost-nyc
+"Outpatient Surgery","Cataract Surgery with Lens Implant","66984","Surgery / Endoscopy Center (ASC)",2583,3887,1304,1.5,https://patientprices.com/guide/cataract-surgery-cost-nyc
+"Infusion Therapy","Biologic / IV Infusion Administration","96413","Outpatient Infusion Center",294,1562,1268,5.3,https://patientprices.com/guide/infusion-biologic-cost-nyc
+"Rehabilitation","Physical Therapy Initial Evaluation & Session","97161 / 97110","Physical Therapy Clinic",239,1311,1072,5.5,https://patientprices.com/guide/physical-therapy-cost-nyc
+"Lab & Blood Work","Comprehensive Blood Panel (CBC + CMP + Lipid + TSH)","85025 / 80053 / 80061","Independent Lab (Quest / LabCorp)",66,118,52,1.8,https://patientprices.com/guide/blood-work-cost-nyc
+"Mental Health","60-Minute Outpatient Psychotherapy Session","90837","Behavioral Health / Therapy",214,612,398,2.9,https://patientprices.com/guide/therapy-mental-health-cost-nyc
