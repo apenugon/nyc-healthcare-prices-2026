@@ -1,4 +1,6 @@
 # 2026 NYC Healthcare Prices Open Dataset & Remote MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-apenugon-nyc-healthcare-prices-2026-248f342e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-apenugon-nyc-healthcare-prices-2026-248f342e)
+
 
 [![Live Price Finder](https://img.shields.io/badge/Live_App-PatientPrices.com-1d4ed8)](https://patientprices.com)
 [![Remote MCP](https://img.shields.io/badge/MCP-Streamable_HTTP_(No_Auth)-059669)](https://patientprices.com/mcp-docs)
