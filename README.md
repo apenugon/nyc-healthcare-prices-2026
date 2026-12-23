@@ -12,6 +12,8 @@ Open 2026 New York City healthcare price transparency dataset, hospital rankings
 - **All 48 NYC Hospitals Ranked (Prices, Leapfrog Safety Grades & Wait Times):** [https://patientprices.com/hospitals](https://patientprices.com/hospitals)
 - **58 NYC Head-to-Head Price Comparisons (`/vs`):** [https://patientprices.com/vs](https://patientprices.com/vs)
 - **NYC Medical Bill & CPT Code Checker (8,997 live CPT codes):** [https://patientprices.com/cpt](https://patientprices.com/cpt)
+- **Free NYC Medical Bill Dispute Letter & Phone Script Generator:** [https://patientprices.com/dispute](https://patientprices.com/dispute)
+- **How to Dispute an Overpriced NYC Hospital Bill (2026 Playbook):** [https://patientprices.com/blog/how-to-dispute-nyc-hospital-bill-2026](https://patientprices.com/blog/how-to-dispute-nyc-hospital-bill-2026)
 - **NYC Hospital Facility Fee (`G0463`) Deep Dive:** [https://patientprices.com/blog/nyc-hospital-facility-fee-g0463-trap](https://patientprices.com/blog/nyc-hospital-facility-fee-g0463-trap)
 - **NYC ER Price Comparison Companion Site:** [https://ercompare.com](https://ercompare.com)
 - **Free Embeddable Newsroom Widget:** [https://patientprices.com/embed](https://patientprices.com/embed)
