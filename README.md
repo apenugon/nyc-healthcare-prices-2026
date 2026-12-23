@@ -10,11 +10,18 @@ Open 2026 New York City healthcare price transparency dataset, hospital rankings
 - **Interactive NYC Price Finder:** [https://patientprices.com](https://patientprices.com)
 - **Full 2026 Data Report:** [I Parsed 12.8M Federal NYC Healthcare Price Files (3×–5.5× Markups)](https://patientprices.com/blog/nyc-hospital-markups-2026)
 - **All 48 NYC Hospitals Ranked (Prices, Leapfrog Safety Grades & Wait Times):** [https://patientprices.com/hospitals](https://patientprices.com/hospitals)
+- **58 NYC Head-to-Head Price Comparisons (`/vs`):** [https://patientprices.com/vs](https://patientprices.com/vs)
 - **NYC Medical Bill & CPT Code Checker (8,997 live CPT codes):** [https://patientprices.com/cpt](https://patientprices.com/cpt)
+- **NYC Hospital Facility Fee (`G0463`) Deep Dive:** [https://patientprices.com/blog/nyc-hospital-facility-fee-g0463-trap](https://patientprices.com/blog/nyc-hospital-facility-fee-g0463-trap)
 - **NYC ER Price Comparison Companion Site:** [https://ercompare.com](https://ercompare.com)
 - **Free Embeddable Newsroom Widget:** [https://patientprices.com/embed](https://patientprices.com/embed)
 
 ![2026 NYC Independent Clinic vs. Hospital Markup Chart](charts/nyc-hospital-markup-2026.png)
+
+### Popular Live 2026 NYC Comparisons
+- **Hospitals:** [NYU Langone vs. Mount Sinai](https://patientprices.com/vs/nyu-langone-vs-mount-sinai) · [Bellevue vs. NYU Langone](https://patientprices.com/vs/bellevue-vs-nyu-langone) · [NYP vs. NYU Langone](https://patientprices.com/vs/nyp-weill-cornell-vs-nyu-langone) · [Maimonides vs. NYP Brooklyn Methodist](https://patientprices.com/vs/nyp-brooklyn-methodist-vs-maimonides)
+- **Clinics vs. Hospitals:** [CityMD vs. NYC Hospital ER](https://patientprices.com/vs/citymd-vs-er) · [One Medical vs. Hospital PCP](https://patientprices.com/vs/one-medical-vs-hospital-pcp) · [Lenox Hill Radiology vs. Hospital MRI](https://patientprices.com/vs/lenox-hill-radiology-vs-hospital-mri) · [Quest vs. LabCorp](https://patientprices.com/vs/quest-vs-labcorp)
+- **NYC Insurers (2026 TiC Rates):** [Aetna vs. UHC/Oxford](https://patientprices.com/vs/aetna-vs-unitedhealthcare-nyc) · [Aetna vs. Cigna](https://patientprices.com/vs/aetna-vs-cigna-nyc) · [EmblemHealth GHI vs. Anthem BCBS](https://patientprices.com/vs/emblemhealth-vs-anthem-nyc) · [Fidelis vs. Oscar NYSOH](https://patientprices.com/vs/fidelis-vs-oscar-nyc)
 
 ---
 
